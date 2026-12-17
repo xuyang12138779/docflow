@@ -1,5 +1,3 @@
-# docflow
-An AI agent that turns messy documents into runnable, reviewable workflows.
 # DocFlow
 
 <p align="center">
