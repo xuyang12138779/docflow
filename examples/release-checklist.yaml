@@ -1,0 +1,19 @@
+name: release-checklist
+version: 1
+steps:
+  - id: S1
+    title: "必须在发布前运行全部单元测试，失败时阻断发布"
+    action: "在发布前运行全部单元测试，失败时阻断发布"
+    depends_on: []
+  - id: S2
+    title: "必须在发布前生成并归档构建产物"
+    action: "在发布前生成并归档构建产物"
+    depends_on: [S1]
+  - id: S3
+    title: "应该在变更日志中记录本次发布的版本号"
+    action: "在变更日志中记录本次发布的版本号"
+    depends_on: [S2]
+  - id: S4
+    title: "需要把发布结果同步到内部通知频道"
+    action: "把发布结果同步到内部通知频道"
+    depends_on: [S3]
